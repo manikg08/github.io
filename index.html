@@ -9,19 +9,19 @@
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap');
 
         :root {
-            --bg-primary: #0a0a0a;
-            --bg-secondary: #111111;
-            --bg-tertiary: #1a1a1a;
+            --bg-primary: #0f1419;
+            --bg-secondary: #1a1f2e;
+            --bg-tertiary: #242b3d;
             --text-primary: #ffffff;
-            --text-secondary: #888888;
-            --text-tertiary: #666666;
-            --accent-primary: #00d4ff;
-            --accent-secondary: #0099cc;
-            --accent-glow: rgba(0, 212, 255, 0.5);
-            --border-color: rgba(255, 255, 255, 0.08);
-            --card-hover: rgba(0, 212, 255, 0.1);
-            --success-color: #4ade80;
-            --warning-color: #facc15;
+            --text-secondary: #a0a0a0;
+            --text-tertiary: #707070;
+            --accent-primary: #2563eb;
+            --accent-secondary: #1d4ed8;
+            --accent-glow: rgba(37, 99, 235, 0.4);
+            --border-color: rgba(255, 255, 255, 0.1);
+            --card-hover: rgba(37, 99, 235, 0.08);
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
         }
 
         * {
@@ -148,7 +148,7 @@
             align-items: center;
             padding: 100px 0 50px;
             position: relative;
-            background: radial-gradient(ellipse at top, rgba(0, 212, 255, 0.1) 0%, transparent 50%);
+            background: radial-gradient(ellipse at top, rgba(37, 99, 235, 0.12) 0%, transparent 50%);
         }
 
         .hero::before {
@@ -158,10 +158,10 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background-image: 
+            background-image:
                 radial-gradient(circle at 20% 80%, var(--accent-glow) 0%, transparent 50%),
-                radial-gradient(circle at 80% 20%, rgba(0, 153, 204, 0.3) 0%, transparent 50%);
-            opacity: 0.3;
+                radial-gradient(circle at 80% 20%, rgba(29, 78, 216, 0.25) 0%, transparent 50%);
+            opacity: 0.4;
             z-index: -1;
         }
 
@@ -744,6 +744,7 @@
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -757,17 +758,17 @@
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content fade-in">
-                <p class="hero-subtitle">Welcome to my portfolio</p>
-                <h1>Engineering the Future with AI & Simulation</h1>
-                <p class="tagline">Computational Engineer crafting intelligent solutions at the intersection of physics and machine learning</p>
+                <p class="hero-subtitle">Research Assistant | Computational Engineer</p>
+                <h1>Manik Gupta</h1>
+                <p class="tagline">Advancing Autonomous Driving & Machine Learning at Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
                 <p class="hero-description">
-                    I specialize in developing advanced simulation frameworks that leverage AI to solve complex engineering challenges. 
-                    From thermo-mechanical analysis to digital twins, I'm passionate about pushing the boundaries of what's possible 
-                    in computational engineering.
+                    Specializing in AI-driven simulation frameworks, transformer-based models, and advanced computational methods.
+                    Currently developing cutting-edge solutions in autonomous driving, combining deep learning with physics-based
+                    simulation to solve complex engineering challenges.
                 </p>
                 <div class="hero-cta">
                     <a href="#contact" class="btn btn-primary">
-                        Start a Conversation <i class="fas fa-arrow-right"></i>
+                        Get In Touch <i class="fas fa-arrow-right"></i>
                     </a>
                     <a href="#projects" class="btn btn-outline">
                         <i class="fas fa-folder-open"></i> View My Work
@@ -785,39 +786,45 @@
             </div>
             <div class="about-grid">
                 <div class="about-content">
-                    <h3>My Mission</h3>
+                    <h3>About Me</h3>
                     <p>
-                        As a master's student in Computational Engineering at Friedrich-Alexander University, 
-                        I'm on a mission to revolutionize how we approach engineering simulations. My work 
-                        focuses on integrating cutting-edge AI techniques with traditional physics-based models 
-                        to create more accurate, efficient, and intelligent engineering solutions.
+                        I'm a Research Assistant at Friedrich-Alexander-Universität Erlangen-Nürnberg, specializing in
+                        Autonomous Driving and Machine Learning. I develop transformer-based vehicle motion forecasting
+                        models for autonomous driving systems, working with cutting-edge technologies like PyTorch,
+                        Transfer Learning, and Multi-task Learning.
                     </p>
                     <p>
-                        Currently working on my thesis at Schaeffler Group, I'm developing advanced models 
-                        for thermo-mechanical fatigue analysis of composite materials. This work combines 
-                        finite element methods with machine learning to predict material behavior under 
-                        complex loading conditions.
+                        Currently pursuing my Master's in Computational Engineering (Expected 86%, March 2026) at FAU,
+                        I hold a Bachelor's in Mechanical Engineering from Dr. A.P.J. Abdul Kalam Technical University,
+                        India (87.5%). My academic journey combines strong foundations in mechanical engineering with
+                        advanced computational methods and artificial intelligence.
                     </p>
                     <p>
-                        My vision extends beyond traditional simulations – I believe the future lies in 
-                        self-adaptive digital twins that can learn, predict, and optimize in real-time, 
-                        making engineering more sustainable and efficient.
+                        My expertise spans AI-driven simulations, FEM modeling, and data engineering. I've successfully
+                        delivered projects ranging from fatigue prediction using ML & FEM to generative AI chatbots,
+                        consistently achieving significant improvements in accuracy and efficiency.
                     </p>
                 </div>
                 <div class="expertise-areas">
                     <div class="expertise-card">
                         <div class="expertise-header">
                             <div class="expertise-icon">
-                                <i class="fas fa-cube"></i>
+                                <i class="fas fa-code"></i>
                             </div>
-                            <h4 class="expertise-title">Simulation & Analysis</h4>
+                            <h4 class="expertise-title">Programming & Data Science</h4>
                         </div>
                         <div class="expertise-skills">
-                            <span class="skill-pill">ABAQUS</span>
-                            <span class="skill-pill">ANSYS</span>
-                            <span class="skill-pill">FEniCSx</span>
-                            <span class="skill-pill">FEMFAT</span>
-                            <span class="skill-pill">Thermo-mechanical</span>
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">NumPy</span>
+                            <span class="skill-pill">Pandas</span>
+                            <span class="skill-pill">SciPy</span>
+                            <span class="skill-pill">Scikit-learn</span>
+                            <span class="skill-pill">Matplotlib</span>
+                            <span class="skill-pill">Seaborn</span>
+                            <span class="skill-pill">MATLAB</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">PostgreSQL</span>
+                            <span class="skill-pill">C++</span>
                         </div>
                     </div>
                     <div class="expertise-card">
@@ -825,30 +832,77 @@
                             <div class="expertise-icon">
                                 <i class="fas fa-brain"></i>
                             </div>
-                            <h4 class="expertise-title">AI & Machine Learning</h4>
+                            <h4 class="expertise-title">Machine Learning & AI</h4>
                         </div>
                         <div class="expertise-skills">
-                            <span class="skill-pill">Deep Learning</span>
                             <span class="skill-pill">PyTorch</span>
-                            <span class="skill-pill">Transformers</span>
-                            <span class="skill-pill">LoRA/PEFT</span>
-                            <span class="skill-pill">RAG Systems</span>
+                            <span class="skill-pill">XGBoost</span>
+                            <span class="skill-pill">Optuna</span>
+                            <span class="skill-pill">Transfer Learning</span>
+                            <span class="skill-pill">Multi-task Learning</span>
+                            <span class="skill-pill">Feature Engineering</span>
+                            <span class="skill-pill">Statistical Modeling</span>
+                            <span class="skill-pill">LLMs</span>
+                            <span class="skill-pill">RAG</span>
                         </div>
                     </div>
                     <div class="expertise-card">
                         <div class="expertise-header">
                             <div class="expertise-icon">
-                                <i class="fas fa-code"></i>
+                                <i class="fas fa-cube"></i>
                             </div>
-                            <h4 class="expertise-title">Development Stack</h4>
+                            <h4 class="expertise-title">Engineering & Tools</h4>
                         </div>
                         <div class="expertise-skills">
-                            <span class="skill-pill">Python</span>
-                            <span class="skill-pill">FORTRAN</span>
-                            <span class="skill-pill">JavaScript</span>
-                            <span class="skill-pill">MATLAB</span>
-                            <span class="skill-pill">API Development</span>
+                            <span class="skill-pill">ABAQUS</span>
+                            <span class="skill-pill">Azure Data Factory</span>
+                            <span class="skill-pill">Databricks</span>
+                            <span class="skill-pill">PySpark</span>
+                            <span class="skill-pill">Power BI</span>
+                            <span class="skill-pill">DAX</span>
+                            <span class="skill-pill">Git</span>
+                            <span class="skill-pill">Jupyter</span>
+                            <span class="skill-pill">Jira</span>
+                            <span class="skill-pill">Confluence</span>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Education</p>
+                <h2 class="section-title">Academic Excellence</h2>
+            </div>
+            <div class="experience-container">
+                <div class="experience-grid">
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-company">Friedrich-Alexander-Universität Erlangen-Nürnberg</h3>
+                                <p class="experience-role">Master in Computational Engineering</p>
+                            </div>
+                            <span class="experience-date">Oct 2022 - Mar 2026</span>
+                        </div>
+                        <p class="experience-description">
+                            Current Grade: 83% | Final Grade: 86% (Expected)
+                        </p>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-company">Dr. A.P.J. Abdul Kalam Technical University</h3>
+                                <p class="experience-role">Bachelor in Mechanical Engineering</p>
+                            </div>
+                            <span class="experience-date">Aug 2016 - Sep 2020</span>
+                        </div>
+                        <p class="experience-description">
+                            Final Grade: 87.5% | Meerut, India
+                        </p>
                     </div>
                 </div>
             </div>
@@ -866,74 +920,176 @@
                     <div class="experience-card">
                         <div class="experience-header">
                             <div>
-                                <h3 class="experience-company">Schaeffler Group</h3>
-                                <p class="experience-role">Graduate Research Engineer</p>
+                                <h3 class="experience-company">Friedrich-Alexander-Universität Erlangen-Nürnberg</h3>
+                                <p class="experience-role">Research Assistant - Autonomous Driving & Machine Learning</p>
                             </div>
-                            <span class="experience-date">Current</span>
+                            <span class="experience-date">Aug 2025 - Present</span>
                         </div>
                         <p class="experience-description">
-                            Leading cutting-edge research on material fatigue prediction using hybrid AI-simulation approaches. 
-                            Developing next-generation computational models that reduce physical testing requirements by 40%.
+                            Developing transformer-based vehicle motion forecasting models for autonomous driving systems,
+                            processing large-scale simulation data and implementing state-of-the-art deep learning techniques.
                         </p>
                         <ul class="experience-highlights">
-                            <li>Architecting advanced material models for anisotropic composites using ABAQUS user subroutines</li>
-                            <li>Implementing machine learning pipelines to predict fatigue life from simulation data</li>
-                            <li>Validating computational models against experimental data with 95% accuracy</li>
+                            <li>Developed a transformer-based vehicle motion forecasting model for autonomous driving</li>
+                            <li>Built ETL pipelines using Azure Data Factory/Databricks for CARLA & SUMO simulation data processing</li>
+                            <li>Implementing PyTorch, Transfer Learning, and Multi-task Learning techniques</li>
                         </ul>
                         <div class="experience-tech">
-                            <span class="skill-pill">ABAQUS</span>
-                            <span class="skill-pill">FORTRAN</span>
-                            <span class="skill-pill">Machine Learning</span>
-                            <span class="skill-pill">MATLAB</span>
+                            <span class="skill-pill">PyTorch</span>
+                            <span class="skill-pill">Transformers</span>
+                            <span class="skill-pill">Azure Data Factory</span>
+                            <span class="skill-pill">Databricks</span>
+                            <span class="skill-pill">PySpark</span>
                         </div>
                     </div>
 
                     <div class="experience-card">
                         <div class="experience-header">
                             <div>
-                                <h3 class="experience-company">Schaeffler Innovation Lab</h3>
-                                <p class="experience-role">Data Analytics Engineer</p>
+                                <h3 class="experience-company">Schaeffler Group</h3>
+                                <p class="experience-role">Master's Thesis - Fatigue Prediction using ML & FEM</p>
                             </div>
-                            <span class="experience-date">2023 - 2024</span>
+                            <span class="experience-date">May 2025 - Apr 2025</span>
                         </div>
                         <p class="experience-description">
-                            Spearheaded digital transformation initiatives, creating data-driven solutions that improved 
-                            sustainability tracking and material data accessibility across global teams.
+                            Developed hybrid ML pipeline for polymer fatigue prediction, achieving 15% accuracy improvement
+                            over traditional FEM approaches while maintaining 8% prediction accuracy.
                         </p>
                         <ul class="experience-highlights">
-                            <li>Architected enterprise-wide API centralizing materials database for 10,000+ components</li>
-                            <li>Built real-time dashboards tracking carbon footprint across supply chain</li>
-                            <li>Led agile development team using modern DevOps practices</li>
+                            <li>Implemented ML pipeline for polymer fatigue prediction with 15% improvement over FEM</li>
+                            <li>Developed hybrid Scikit-learn & FEM approach combining ML, FE, and Hi-FEM while maintaining 8% accuracy</li>
+                            <li>Built statistical workflows to analyze stress distributions in thermoplastic welds from 200+ simulations</li>
+                            <li>Automated ABAQUS parametric studies with Python scripts, saving 60% configuration time</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">Scikit-learn</span>
+                            <span class="skill-pill">SciPy</span>
+                            <span class="skill-pill">ABAQUS</span>
+                            <span class="skill-pill">MATLAB</span>
+                            <span class="skill-pill">XGBoost</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-company">Schaeffler Group</h3>
+                                <p class="experience-role">Data Science Intern - Structure & Tribology</p>
+                            </div>
+                            <span class="experience-date">Jan 2025 - Apr 2025</span>
+                        </div>
+                        <p class="experience-description">
+                            Built automated Python workflows and ABAQUS API integration for parametric studies,
+                            significantly reducing simulation configuration time.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Built statistical workflows to analyze stress distributions in thermoplastic welds from 200+ simulations</li>
+                            <li>Automated ABAQUS parametric studies using Python scripts, saving 60% configuration time</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="skill-pill">ABAQUS Python API</span>
+                            <span class="skill-pill">Git</span>
+                            <span class="skill-pill">PTC Creo</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-company">Schaeffler Group</h3>
+                                <p class="experience-role">Data Analytics - Sustainability & Material Development</p>
+                            </div>
+                            <span class="experience-date">Jul 2023 - Dec 2024</span>
+                        </div>
+                        <p class="experience-description">
+                            Led data engineering and analytics initiatives for sustainability tracking and material database
+                            management, serving 500+ products with automated ETL pipelines and interactive dashboards.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Designed automated ETL pipelines using Python (Pandas, SQL) to extract material data from PLM systems for 500+ products</li>
+                            <li>Created structured database for carbon footprint analysis</li>
+                            <li>Built data analytics and management to visualize product development scenarios with real-time data integration</li>
+                            <li>Created interactive Power BI dashboards for sustainability KPI tracking</li>
+                            <li>Implemented data quality workflows to detect anomalies and standardize data from sources (SAP, Windchill)</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">Pandas</span>
+                            <span class="skill-pill">Flask</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">Power BI</span>
+                            <span class="skill-pill">DAX</span>
+                            <span class="skill-pill">Windchill PLM</span>
+                            <span class="skill-pill">Jira</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-company">Kellogg Brown & Root</h3>
+                                <p class="experience-role">Associate Technical Professional</p>
+                            </div>
+                            <span class="experience-date">Nov 2021 - Oct 2022</span>
+                        </div>
+                        <p class="experience-description">
+                            Delivered engineering solutions for EPC projects, developing Power BI dashboards and
+                            parameter-based equipment databases for efficient design retrieval.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Built Power BI dashboard for monitoring EPC project progress across multiple teams in different countries</li>
+                            <li>Created parameter-based equipment database with search functionality to retrieve historical designs</li>
+                            <li>Enabled quick retrieval of similar equipment specifications (e.g., ammonia converters by size, pressure, temperature)</li>
                         </ul>
                         <div class="experience-tech">
                             <span class="skill-pill">Power BI</span>
-                            <span class="skill-pill">Python APIs</span>
-                            <span class="skill-pill">Django</span>
-                            <span class="skill-pill">Data Analytics</span>
+                            <span class="skill-pill">Data Management</span>
                         </div>
                     </div>
 
                     <div class="experience-card">
                         <div class="experience-header">
                             <div>
-                                <h3 class="experience-company">Engineering Consultancy</h3>
-                                <p class="experience-role">Mechanical Design Engineer</p>
+                                <h3 class="experience-company">Continental Tires</h3>
+                                <p class="experience-role">Quality Engineer</p>
                             </div>
-                            <span class="experience-date">2021 - 2022</span>
+                            <span class="experience-date">May 2021 - Nov 2021</span>
                         </div>
                         <p class="experience-description">
-                            Delivered critical engineering solutions for industrial projects, combining traditional 
-                            mechanical design with innovative computational approaches.
+                            Conducted internal quality audits and led cross-functional teams to develop working standards
+                            for individual product lines in passenger car tire manufacturing.
                         </p>
                         <ul class="experience-highlights">
-                            <li>Performed advanced stress analysis for pressure vessels and heat exchangers</li>
-                            <li>Developed internal knowledge management system reducing project research time by 30%</li>
-                            <li>Created automated design validation tools using Python and JavaScript</li>
+                            <li>Conducted internal quality audits to ensure compliance with standards in passenger car tire manufacturing</li>
+                            <li>Performed FMEA analysis with cross-functional teams to develop working standards for individual product lines</li>
                         </ul>
                         <div class="experience-tech">
-                            <span class="skill-pill">CAD/CAE</span>
-                            <span class="skill-pill">ASME Standards</span>
-                            <span class="skill-pill">Full-Stack Dev</span>
+                            <span class="skill-pill">Quality Audits</span>
+                            <span class="skill-pill">FMEA</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-company">Continental Tires</h3>
+                                <p class="experience-role">Graduate Apprentice Trainee - Mechanical</p>
+                            </div>
+                            <span class="experience-date">Nov 2020 - May 2021</span>
+                        </div>
+                        <p class="experience-description">
+                            Coordinated shift production targets and performance metrics across production floor and
+                            support departments (quality, planning, maintenance).
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Planned and arranged shift schedules based on requirements from quality and production planning departments</li>
+                            <li>Optimized workforce allocation to meet production targets</li>
+                            <li>Monitored shift production targets and performance metrics, coordinating between production floor and support departments</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="skill-pill">Production Planning</span>
+                            <span class="skill-pill">Operations Management</span>
                         </div>
                     </div>
                 </div>
@@ -953,37 +1109,18 @@
                         <i class="fas fa-fire-alt project-icon"></i>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Advanced Casting Simulation Framework</h3>
+                        <h3 class="project-title">Modeling Air Gap Effects in Casting Processes</h3>
                         <p class="project-description">
-                            Developed a revolutionary simulation methodology for predicting gap formation during 
-                            metal solidification. This framework reduced casting defects by 25% and improved 
-                            production efficiency through accurate thermal-mechanical coupling.
+                            Implemented data-driven methodology for casting solidification analysis, extracting thermal and
+                            geometric features from 50+ ABAQUS simulations to train predictive models. Developed Python-based
+                            data processing workflows to analyze coupled thermomechanical simulation outputs, identifying key
+                            parameters affecting solidification rates.
                         </p>
                         <div class="project-tech-stack">
                             <span class="skill-pill">ABAQUS</span>
-                            <span class="skill-pill">Python Automation</span>
-                            <span class="skill-pill">FORTRAN Subroutines</span>
-                            <span class="skill-pill">Thermal Analysis</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-project-diagram project-icon"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Peridynamics Fracture Prediction System</h3>
-                        <p class="project-description">
-                            Implemented a novel computational framework using peridynamics theory to simulate 
-                            crack propagation in brittle materials. This non-local approach provides superior 
-                            accuracy in predicting complex fracture patterns.
-                        </p>
-                        <div class="project-tech-stack">
                             <span class="skill-pill">Python</span>
-                            <span class="skill-pill">Numerical Methods</span>
-                            <span class="skill-pill">Scientific Computing</span>
-                            <span class="skill-pill">Parallel Processing</span>
+                            <span class="skill-pill">Data Processing</span>
+                            <span class="skill-pill">Thermomechanical Analysis</span>
                         </div>
                     </div>
                 </div>
@@ -993,17 +1130,42 @@
                         <i class="fas fa-robot project-icon"></i>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">AI-Powered Knowledge Assistant</h3>
+                        <h3 class="project-title">Generative AI-based Chatbot for ISKCON</h3>
                         <p class="project-description">
-                            Built an intelligent chatbot using state-of-the-art RAG architecture and fine-tuned 
-                            LLMs. The system demonstrates how AI can be specialized for domain-specific 
-                            applications with high accuracy and contextual understanding.
+                            Built a Flask web application featuring Retrieval-Augmented Generation (RAG) for context-aware
+                            responses using Google's Gemini AI. Designed query processing pipeline with multi-agent RAG,
+                            implemented PostgreSQL database for chat history persistence, and built user rating system with
+                            real-time response generation using LLM normalization and vector extraction.
                         </p>
                         <div class="project-tech-stack">
-                            <span class="skill-pill">LLM Fine-tuning</span>
-                            <span class="skill-pill">RAG Architecture</span>
-                            <span class="skill-pill">Vector Databases</span>
-                            <span class="skill-pill">NLP</span>
+                            <span class="skill-pill">LoRA</span>
+                            <span class="skill-pill">PEFT</span>
+                            <span class="skill-pill">Python (Flask)</span>
+                            <span class="skill-pill">Pinecone</span>
+                            <span class="skill-pill">MongoDB</span>
+                            <span class="skill-pill">HTML/CSS/JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-code project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Content Generation Platform</h3>
+                        <p class="project-description">
+                            Built Streamlit web application integrating Google Gemini AI for automated article generation,
+                            featuring web scraping (BeautifulSoup) and Google Sheets API for task management. Implemented
+                            multi-step workflow with session state management, OAuth2 authentication, and real-time collaboration
+                            features, reducing manual content creation time by 80%.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">Streamlit</span>
+                            <span class="skill-pill">Google Generative AI</span>
+                            <span class="skill-pill">BeautifulSoup</span>
+                            <span class="skill-pill">Google Sheets API</span>
                         </div>
                     </div>
                 </div>
@@ -1033,12 +1195,12 @@
                     <div class="contact-method">
                         <i class="fas fa-phone"></i>
                         <h3>Phone</h3>
-                        <p><a href="tel:+4915510542125">+49 155 1054 2125</a></p>
+                        <p><a href="tel:+4915510542125">+49 1551 054 2125</a></p>
                     </div>
                     <div class="contact-method">
                         <i class="fas fa-map-marker-alt"></i>
                         <h3>Location</h3>
-                        <p>Erlangen, Germany</p>
+                        <p>Herzogenaurach, Germany</p>
                     </div>
                 </div>
 
@@ -1046,7 +1208,7 @@
                     <a href="https://www.linkedin.com/in/manik-gupta-b019361a9/" class="social-link" target="_blank" aria-label="LinkedIn">
                         <i class="fab fa-linkedin"></i>
                     </a>
-                    <a href="https://github.com/manikgupta" class="social-link" target="_blank" aria-label="GitHub">
+                    <a href="https://github.com/manikg08" class="social-link" target="_blank" aria-label="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
                     <a href="mailto:manikg46@gmail.com" class="social-link" aria-label="Email">
